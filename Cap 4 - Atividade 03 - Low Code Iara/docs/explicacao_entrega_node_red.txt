@@ -1,0 +1,25 @@
+Área escolhida: Catálogo de jogos da plataforma Iara Games.
+
+A interface foi estruturada como um painel interativo em Node-RED Dashboard para simular a loja da Iara Games. O usuário pode pesquisar pelo nome do jogo ou estúdio, filtrar por gênero e selecionar uma faixa de preço. Ao clicar em “Buscar jogos”, o flow monta uma URL dinâmica simulada, como se fosse uma consulta para uma API do catálogo.
+
+Estrutura da interface:
+1. Cabeçalho visual com identidade da Iara Games e descrição do protótipo.
+2. Formulário de filtros com campos de texto e seleção.
+3. URL dinâmica exibida na tela para demonstrar a lógica de consumo.
+4. Cards com os jogos encontrados, trazendo nome, gênero, nota, estúdio, plataforma, destaque e preço.
+5. Tabela resumida com os mesmos dados em formato organizado.
+6. Indicadores com total de jogos encontrados, nota média e quantidade de jogos grátis.
+7. Gráfico de barras mostrando o preço dos jogos filtrados.
+
+Consumo de dados:
+Nesta versão, os dados são simulados dentro de um nó Function do Node-RED, representando uma API mockada. A estrutura já está preparada para futura troca por um nó HTTP Request conectado a uma API real.
+
+Personalização visual:
+Foi aplicado tema escuro com azul, ciano, verde e roxo, mantendo uma linguagem moderna e tecnológica, alinhada à proposta da plataforma Iara Games.
+
+Como usar:
+1. Abrir o Node-RED.
+2. Acessar Menu > Import > Clipboard.
+3. Colar o conteúdo do arquivo flows/node_red_iara_games_catalogo_flow.json.
+4. Clicar em Import e depois Deploy.
+5. Abrir o dashboard do Node-RED em /ui.
